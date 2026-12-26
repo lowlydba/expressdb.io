@@ -30,6 +30,7 @@ Most open source, all free. Scripts, tools, and resources pertinent to SQL Serve
 - [Modern SQL](https://modern-sql.com/) - A site explaining modern features of the SQL standard & which products use them.
 - [EndofLife.Date](https://endoflife.date/mssqlserver) - EOL for MSSQL (and many others).
 - [Query Store Best Practices](https://www.sqlskills.com/blogs/erin/query-store-best-practices/) - by Erin Stellato
+- [C# vs SQL Server Rounding Calculator](https://quorumproof.com/tools/dotnet-bankers-rounding-tester/) - Shows where the .NET default and T-SQL `ROUND` differ by a cent.
 
 ## SSMS Plugins
 
